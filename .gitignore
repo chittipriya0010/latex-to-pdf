@@ -1,0 +1,70 @@
+# ===========================
+# Node Modules
+# ===========================
+node_modules/
+**/node_modules/
+
+# ===========================
+# Environment Variables
+# ===========================
+.env
+.env.local
+.env.*.local
+server/.env
+
+# ===========================
+# Build Outputs
+# ===========================
+dist/
+build/
+client/dist/
+
+# ===========================
+# LaTeX Temp Files (server/temp)
+# ===========================
+server/temp/
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.bbl
+*.blg
+*.nav
+*.snm
+*.vrb
+
+# ===========================
+# OS Files
+# ===========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===========================
+# Editor/IDE
+# ===========================
+.vscode/
+.idea/
+*.suo
+*.user
+*.swp
+*.swo
+
+# ===========================
+# Logs
+# ===========================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ===========================
+# Misc
+# ===========================
+.cache/
+coverage/
+.nyc_output/

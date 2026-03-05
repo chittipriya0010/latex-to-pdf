@@ -1,0 +1,11 @@
+.code-editor-wrapper {
+    height: 100%;
+    width: 100%;
+    background-color: var(--editor-bg);
+    overflow: hidden;
+    border-right: 1px solid var(--border);
+}
+
+.cm-editor {
+    height: 100%;
+}
